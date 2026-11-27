@@ -1,0 +1,6 @@
+{
+  "name": "SortViz Studio",
+  "description": "Visualisasi interaktif dan pembelajaran algoritma sorting dengan eksekusi langkah demi langkah, pseudocode tersinkronisasi, dan analisis kompleksitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
